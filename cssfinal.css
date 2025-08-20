@@ -1,0 +1,1158 @@
+body{
+  animation-name: colors;
+  animation-iteration-count: infinite;
+  animation-duration: 50s;
+}
+@keyframes colors{
+  0%{background-color: rgb(130, 6, 111);}
+  10%{background-color: rgb(222, 49, 150);}
+  20%{background-color: green;}
+  30%{background-color: rgb(64, 64, 179);}
+  40%{background-color: rgb(141, 11, 141);}
+  45%{background-color: rgb(69, 66, 66);}
+  50%{background-color: indigo;}
+  60%{background-color: rgb(200, 200, 11);}
+  70%{background-color: rgb(0, 255, 0);}
+  80%{background-color: rgb(0, 0, 255);}
+  90%{background-color: rgb(255, 0, 255);}
+  100%{background-color: rgb(2, 70, 70);}
+
+}
+
+#nav{
+  animation-name: menu;
+  border: 2px solid black;
+  list-style: none;
+  display: flex;
+  display: inline-block;
+  position: fixed;
+ overflow: hidden;
+ overflow: scroll;
+  background-color: rgb(137, 45, 104);
+  margin-top: -1px;
+  height: 700px;
+  padding-right: -1px;
+  font-size: 18px;
+  font-weight: 50px;
+  width:190px ;
+  top: -1px;
+  left: -1px;
+  z-index: -1;
+animation-iteration-count: infinite;
+animation-duration: 50s;
+  
+}
+@keyframes menu{
+  0%{
+    background-color: rgb(230, 116, 198);
+  }
+  10%{background-color: rgb(8, 182, 34);}
+  20%{background-color: green;}
+  30%{background-color: blue;}
+  40%{background-color: violet;}
+  45%{background-color: rgb(69, 66, 66);}
+  50%{background-color: rgb(123, 7, 7);}
+  60%{background-color: rgb(255, 255, 0);}
+  70%{background-color: rgb(0, 255, 0);}
+  80%{background-color: rgb(0, 0, 255);}
+  90%{background-color: rgb(255, 0, 255);}
+  100%{background-color: rgb(0, 255, 255);}
+  10%{background-color: yellow;}
+
+}
+@media screen and(max-width:500px){
+  .content{
+    margin-left: 350px;
+  }
+  
+}
+  
+
+.content{
+  margin-left: 300px;
+  background-color: rgb(144, 144, 254);
+}
+
+#nav li{
+  
+  margin: 10px;
+  padding: 3px;
+  
+}
+#nav li a{
+  text-decoration: none;
+  color: white;
+}
+ #nav li a:hover{
+  font-family:  monospace;
+  font-weight: 90px;
+  color: black;
+  transform: scale(2);
+  font-size: 23px;
+  height: 30px;
+  width: 300px;
+ transform: scale(1,1);
+ transition-duration: 1s;
+  
+ }
+
+
+ #boxmodelproperties h3{
+  border: 4PX solid black;
+  padding: 30px;
+  width: 300px;
+background-color: brown;
+  outline-offset: 30px;
+  outline:2px solid black ;
+  list-style-type: none;
+  text-align: center;
+ 
+  
+ } 
+ #boxmodelproperties{
+  align-content: center;
+  justify-content: center;
+ }
+ #column    p{
+  column-count: 5;
+  column-rule: 2px solid rgb(2, 66, 66);
+  
+}
+/* synax */
+.syntax{
+  font-family:  'Cochin','Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, ;
+  background-color: slategray;
+  padding: 20px;
+  border-radius: 30px;
+  height: 350px;
+  width: 600px;
+}
+.css{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgb(10, 10, 87);
+  font-size: 50px;
+}
+/*pagination */  
+.pagination li {
+  display: inline-block;
+  text-align: center;
+
+}
+.pagination li a{
+  display: inline-block;
+  text-decoration: none;
+  width: 70px;
+  height: 80px;
+  font-size: 30px;
+  padding: 40px;
+  border: 3px rgb(147, 6, 30) solid;
+  margin: 20px;
+}
+.pagination li a:hover{
+  font-size: 50px;
+  transition-duration: 1s;
+  
+}
+.pagination  span{
+  font-size: 80px;
+}
+.sp{
+  font-size: 80px;
+  position: relative;
+}
+.pagination li .active{
+  color: rgb(7, 0, 0);
+  text-decoration: underline;
+  background-color: rgb(235, 134, 134);
+}
+    /*boooooooooooooooooooooooxxxxxxxshadowww */  
+    #box{
+      width: 200px;
+      height: 200px;
+      font-size: 30px;
+      border: 2px solid rgb(2, 66, 66);
+      padding: 10px;
+      color: blueviolet;
+      box-shadow: 30px 30px 10px rgb(2, 66, 66);
+    }
+      /*oovvverrrwwflow */  
+      .ov div section{
+      display: flex;
+      display: inline-block;
+    
+
+      margin: 20px;
+      }
+      .ov{
+        border: 5px solid rgb(36, 0, 12);
+        border-radius: 50px;
+        align-items: center;
+        justify-content: space-between;
+      }
+    #visible p{
+      overflow: visible;
+      border: 5px solid rgb(33, 1, 63);
+      width: 400px;
+      height: 150px;
+      background-color: rgb(248, 130, 152);
+    }
+    #hidden p{
+      overflow: hidden;
+      border: 5px solid rgb(33, 1, 63);
+      width: 400px;
+      height: 150px;
+      background-color: rgb(248, 130, 152);
+    }
+    h1{
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      color: rgb(88, 4, 104);
+      font-size: 50px;
+    }
+    #scroll p{
+      overflow: scroll;
+      border: 5px solid rgb(33, 1, 63);
+      width: 400px;
+      height: 150px;
+      background-color: rgb(248, 130, 152);
+    }
+    #auto p{
+      overflow:auto;
+      border: 5px solid rgb(33, 1, 63);
+      width: 400px;
+      height: 150px;
+      background-color: rgb(248, 130, 152);
+    }
+    /* displayyyyyyyyyyyyyyyy*/
+    .block h4{
+      display: block;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(3, 29, 83);
+      padding: 10px;
+    }
+    #inline h5{
+      display: inline;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(3, 38, 72);
+      margin: 20px;
+      padding: 10px;
+    }
+    #flex h4{
+      display: flex;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(2, 16, 70);
+      margin: 20px;
+      padding: 10px;
+    }
+    #ib h4{
+      display: inline-block;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(3, 46, 88);
+      margin: 20px;
+      padding: 10px;
+    }
+    #none{
+      display: none;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(2, 67, 61);
+      margin: 20px;
+      padding: 10px;
+    }
+    
+    #vh{
+      visibility: hidden;
+      color: rgb(174, 58, 5);
+      font-size: 30px;
+      border: 3px solid rgb(0, 50, 41);
+      margin: 20px;
+      padding: 10px;
+    }
+    /* float*/
+    #ft{
+      border: 4px solid goldenrod;
+      height: 250px;
+      padding: 5px;
+    }
+    .ft{
+      float: left;
+      padding: 5px;
+    }
+    #ftr{
+      border: 4px solid goldenrod;
+      height: 250px;
+      padding: 5px;
+      margin-top: 13px;
+    }
+    .fr{
+      float: right;
+    }
+    .fh{
+      color: rgb(80, 1, 106);
+      font-size: 25px;
+    }
+    /*text */
+    .ts{
+      color: rgb(72, 3, 3);
+      font-family: Georgia, Times, 'Times New Roman', serif;
+      padding: 20px;
+      border-radius: 30px;
+      font-size: 36px;
+    
+    }
+    .h2{
+      color: brown;
+      border: 2px solid grey;
+      background-image: linear-gradient( 30deg,pink, rgb(255, 255, 255),rgb(168, 255, 252));
+      display: inline-block;
+    font-family:cursive;
+      padding: 20px;
+      border-radius: 30px;
+    }
+    .center{
+      text-align:center;
+     font-family:cursive;
+    }
+    .right{
+      text-align: right;
+      font-family:cursive;
+    }
+    .left{
+      text-align: left;
+    font-family:cursive;
+    }
+    .tl{
+      text-align-last: justify;
+     font-family:cursive;
+    }
+    #o{
+      text-decoration:3px rgb(84, 1, 1) solid overline;
+    }
+    #u{
+      text-decoration:3px rgb(81, 1, 1) wavy underline;
+
+    }
+    #t{
+      text-decoration:2px rgb(231, 85, 85) solid line-through;
+
+    }
+    
+ #c{
+  text-transform: capitalize;
+  font-size: 26px;
+  font-weight: 35px;
+ }
+ #l{
+  text-transform: lowercase;
+  font-size: 26px;
+  font-weight: 35px;
+ }
+ #up{
+  text-transform: uppercase;
+  font-size: 26px;
+  font-weight: 35px;
+ }
+ .div h3{
+  display:inline-block;
+ }
+    /* zzzzzzindex*/
+    #z{
+      z-index: -1;
+      position: absolute;
+      top: 6030px;
+      left: opx;
+    }
+    /* boooxx*/
+    #box{
+      width: 200px;
+      height: 200px;
+      font-size: 30px;
+      border: 2px solid rgb(2, 66, 66);
+      padding: 10px;
+      color: rgb(11, 1, 21);
+      box-shadow: 30px 30px 10px rgb(0, 6, 6);
+    }
+      /* transformmmmmmmmmmm*/
+    .trans h2{
+      border: 3px solid rgb(9, 1, 48);
+      color: rgb(1, 8, 19);
+      width: 200px;
+      height: 200px;
+      background-color: rgb(244, 208, 241)
+     
+    }
+    #te:hover{
+      transform: translate(50px,70px);
+      transition-duration: 5s ;
+      width: 500px;
+}
+#r:hover{
+      transform: rotate(360deg);
+      transition-duration: 5s ;
+      width: 400px;
+}
+#s:hover{
+      transform: scale(2);
+      transition-duration: 5s ;
+      width: 400px;
+    }
+    #sk:hover{
+      transform: skew(45deg);
+      transition-duration: 5s;
+      width: 400px;
+    }
+      /* transitionnnnnnnnnnnnn*/
+    .ease:hover{
+      transition-timing-function: ease;
+      
+      transition-duration: 5s;
+      width: 600px;
+    
+    }
+    .ei:hover{
+      width: 600px;
+      transition-duration: 3s;
+      transition-timing-function: ease-in;
+    }
+    .eo:hover{
+      width: 600px;
+      transition-duration: 3s;
+      transition-timing-function: ease-out;
+    }
+    .eio:hover{
+      width: 600px;
+      transition-duration: 3s;
+      transition-timing-function: ease-in-out;
+    }
+    .c:hover{
+      width: 600px;
+      transition-duration: 3s;
+      transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    }
+/* animation */
+    #ani{
+      animation-name: ani;
+      animation-duration: 10s;
+      position: relative;
+      animation-iteration-count: infinite;
+        width: 100px;
+      height: 100px;
+    }
+    @keyframes ani{
+      1%{background-color: red; left:0px; top: 0px;}
+      25%{background-color: yellow; left:200px; top:0px;}
+     50%{background-color: green; left:200px; top:200px;} 
+     75%{background-color: blue; left:0px; top:200px;}
+     80%{background-color: violet;left:0px; top:0px;}
+     90%{background-color: rgb(255, 0, 0);box-shadow: 0px 28px 16px 10px rgb(10, 0, 0);}
+    }
+    #ani2{
+      animation-name: ani2;
+   
+      position: relative;
+      animation-duration: 10s;
+      animation-iteration-count: infinite;
+        width: 200px;
+      height: 200px;
+    }
+    @keyframes ani2{
+      0%{
+        background-image: url(https://theflora.in/cdn/shop/articles/pexels-brett-sayles-992734_1.jpg?v=1738243273&width=2048);
+        background-size: cover;
+        top: 0px;
+        left: 0px;
+      }
+      50%{
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdCsMBOAM9hWmfSpH3atS75RcKdnIozOahVQ&s);
+        background-size: cover;
+        opacity: 0.8;
+        top: 0px;
+        left: 200px;
+      }
+      75%{
+        background-image: url(https://static.vecteezy.com/system/resources/thumbnails/044/149/630/small_2x/a-vibrant-bouquet-of-pink-and-purple-flowers-free-photo.jpg);
+        background-size: cover;
+        top: 200px;
+        left: 200px;
+      }
+      90%{
+        background-image: url(https://wallpapershome.com/images/pages/pic_h/5186.jpg);
+        background-size: cover;
+        top: 200px;
+        left: 0px;
+      }
+      100%{
+        background-image: url(https://theflora.in/cdn/shop/articles/pexels-brett-sayles-992734_1.jpg?v=1738243273&width=2048);
+        background-size: cover;
+        top: 0px;
+        left: 0px;
+    }
+  }
+  body{
+    animation-name: colors;
+    animation-iteration-count:infinite;
+   animation-duration: 40s;
+
+  }
+  @keyframes colors{
+    0%{
+      background-color: red;
+    }
+    10%{background-color: yellow;}
+    20%{background-color: green;}
+    30%{background-color: blue;}
+    40%{background-color: violet;}
+    50%{background-color: rgb(255, 0, 0);}
+    60%{background-color: rgb(255, 255, 0);}
+    70%{background-color: rgb(0, 255, 0);}
+    80%{background-color: rgb(0, 0, 255);}
+    90%{background-color: rgb(255, 0, 255);}
+    100%{background-color: rgb(0, 255, 255);}
+    10%{background-color: yellow;}
+  }
+  /* gradient */
+  #lg{
+    height: 300px;
+    offset: 50px;
+    color: black;
+    padding: 10px;
+    animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    background-image: linear-gradient(rgb(255, 0, 0),rgb(0, 255, 0),rgb(0, 0, 255),rgb(0, 255, 255));
+        }
+        @keyframes rotate {
+         0%{
+           transform: rotatey(360deg);
+         }
+        }
+       
+        #lr{
+          width: 300px;
+          height: 300px;
+          animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    background: repeating-linear-gradient( rgb(255, 0, 0) 20%,rgb(0, 255, 0) 30%,rgb(0, 0, 255) 30%,rgb(0, 255, 255) 10%);
+        }
+        #lgd{
+          width: 300px;
+          height: 300px;
+          animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+          background-image: linear-gradient(40deg ,rgb(255, 0, 0),rgb(0, 255, 0),rgb(0, 0, 255),rgb(0, 255, 255));
+        }
+        #ld{
+          width: 300px;
+          height: 300px;
+          animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+          background-image: linear-gradient(to right,rgb(255, 0, 0),rgb(0, 255, 0),rgb(0, 0, 255),rgb(0, 255, 255));
+        }
+     
+        #linear{
+      display: block;
+      display: flex;
+      justify-content: space-around;
+          margin: 10px;
+          border: 8px solid black;
+          padding: 10px;
+          border-radius: 50px;
+        }
+       #cc{
+        width: 300px;
+        height: 300px;
+        animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+        background: conic-gradient(rgb(255, 0, 0),rgb(0, 255, 0),rgb(0, 0, 255),rgb(0, 255, 255));
+        border-radius: 20px; 
+       }
+       #cr{
+        width: 300px;
+        height: 300px;
+        background: repeating-conic-gradient(rgb(255, 0, 0) 20%,rgb(0, 255, 0) 30%,rgb(0, 0, 255) 30%,rgb(0, 255, 255) 10%);
+        border-radius: 20px; 
+       }
+       #ca{
+        width: 300px;
+        height: 300px;
+        background: conic-gradient(rgb(255, 0, 0) 45deg,rgb(0, 255, 0) 90deg,rgb(0, 0, 255) 180deg,rgb(0, 255, 255));
+      border-radius: 20px; 
+      }
+       #cp{
+        width: 300px;
+        height: 300px;
+        background: conic-gradient(at 60% 45%,rgb(255, 0, 0),rgb(0, 255, 0),rgb(0, 0, 255),rgb(0, 255, 255));
+        border-radius: 20px; 
+       }
+       #conic{
+        display: inline-block;
+        display: flex;
+        margin: 10px;
+        border: 8px solid black;
+        padding: 10px;
+        justify-content: space-around;
+        border-radius: 50px;
+        animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    
+       }
+       #rg{
+        width: 300px;
+        height: 300px;
+        animation-name: rotatex;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+        background: radial-gradient(rgb(238, 234, 4),rgb(181, 31, 4),rgb(132, 192, 67),rgb(0, 255, 255));
+       }
+       #rr{
+        width: 300px;
+        height: 300px;
+        animation-name: rotatex;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+        background: repeating-radial-gradient(rgb(238, 234, 4) 60%,rgb(181, 31, 4) 50%,rgb(132, 192, 67) 30%,rgb(4, 103, 103) );
+       }
+       #rs{
+        width: 300px;
+        height: 300px;
+        animation-name: rotatex;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+        background: radial-gradient(ellipse ,rgb(238, 234, 4) 20%,rgb(181, 31, 4) 40%,rgb(132, 192, 67),rgb(0, 255, 255));
+    
+       }
+       #rsc{
+        width: 300px;
+        height: 300px;
+        animation-name: rotatex;
+    animation-iteration-count: infinite;
+    animation-duration: 6s;
+        background: radial-gradient(closest-side at 60% 50%,rgb(238, 234, 4),rgb(181, 31, 4),rgb(132, 192, 67),rgb(0, 56, 73));
+       }
+       @keyframes rotatex {
+         0%{
+          transform: rotateX(90deg);
+         }
+       }
+       #radical{
+        display: inline-block;
+        display: flex;
+        margin: 10px;
+        border: 8px solid black;
+        padding: 10px;
+        justify-content: space-around;
+        border-radius: 50px;
+        
+       }
+       /* tooltip*/
+       #ttop{
+        position: relative;
+        color: black;
+        border: 3px solid rgb(134, 32, 32);
+        background-color: brown;
+        padding: 10px;
+        display: inline-block;
+        border-radius: 20px;
+        box-shadow: 0px 0px 20px rgb(126, 7, 7);
+      }
+      #ttop span{
+        display: none;
+       
+        background-color: rgb(178, 80, 80);
+        color: #fff;
+        border-radius: 6px;
+        position: absolute;
+      
+        top: -45px;
+        
+      }
+      #ttop:hover span{
+        display: block;
+        box-shadow: 0px 0px 20px black;
+        border-radius: 10px;
+        padding: 10px;
+  
+        visibility: visible;
+          transition-duration: 3s;
+        z-index: 1;
+      }
+      #tright{
+        position: relative;
+        margin-left: 90px;
+        color: black;
+        border: 3px solid rgb(134, 32, 32);
+        background-color: brown;
+        padding: 10px;
+        display: inline-block;
+        border-radius: 20px;
+        box-shadow: 0px 0px 20px rgb(126, 7, 7);
+      }
+    #tright span{
+        display: none;
+        background-color: rgb(178, 80, 80);
+        color: #fff;
+        border-radius: 6px;
+        position: absolute;
+        top: -5px;
+        left: 199px;
+    }
+    #tright:hover span{
+      display: block;
+      box-shadow: 0px 0px 40px black;
+      border-radius: 10px;
+      padding: 10px;
+      visibility: visible;
+        transition-duration: 3s;
+      z-index: 1;
+    }
+    #tbottom{
+      position: relative;
+      margin-left: 100px;
+      color: black;
+      border: 3px solid rgb(134, 32, 32);
+      background-color: brown;
+      padding: 10px;
+      display: inline-block;
+      border-radius: 20px;
+      box-shadow: 0px 0px 20px rgb(126, 7, 7);
+    }
+  #tbottom span{
+      display: none;
+      background-color: rgb(178, 80, 80);
+      color: #fff;
+      border-radius: 6px;
+      position: absolute;
+      bottom: -55px;
+      
+  }
+  #tbottom:hover span{
+    display: block;
+    box-shadow: 0px 0px 40px black;
+    border-radius: 10px;
+    padding: 10px;
+    visibility: visible;
+      transition-duration: 3s;
+    z-index: 1;
+  }
+  #tleft{
+    position: relative;
+    margin-left: 100px;
+    color: black;
+    border: 3px solid rgb(134, 32, 32);
+    background-color: brown;
+    padding: 10px;
+    display: inline-block;
+    border-radius: 20px;
+    margin-left: 160px;
+    box-shadow: 0px 0px 20px rgb(126, 7, 7);
+  }
+  #tleft span{
+    display: none;
+    background-color: rgb(178, 80, 80);
+    color: #fff;
+    border-radius: 6px;
+    position: absolute;
+  top: -5px;
+  left: -130px;
+    
+  }
+  #tleft:hover span{
+  display: block;
+  box-shadow: 0px 0px 40px black;
+  border-radius: 10px;
+  padding: 10px;
+  visibility: visible;
+    transition-duration: 3s;
+  z-index: 1;
+  }
+  #tp{
+    border: 3px solid rgb(134, 32, 32);
+    padding: 30px;
+    border-radius: 30px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+    /* images */
+  #filters{
+    border: 3px solid rgb(0, 0, 0);
+    padding: 20px;
+    display: inline-block;
+   }
+   #filters img{
+    padding: 30px;
+   }
+   #reflectr img{
+    -webkit-box-reflect:right;
+    padding: 10px;
+   }
+   #reflectl img{
+     -webkit-box-reflect:left;
+     padding: 10px;
+     position: relative;
+     left: 320px;
+    }
+    /* flexxxxx*/
+    @media screen and (max-width:500px){
+      #fx{
+        flex-direction: column;
+      }
+      
+    }
+ #fx h5{
+  width: 100px;
+  height: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+ 
+
+
+ }
+ #fx{
+  border: 3px solid black;
+    display: flex;
+    padding: 10px;
+    background-color: #f1f1f1;
+
+   }
+ #fxdirextion h5{
+  width: 100px;
+  height: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+
+ }
+ #fxdirextion{
+  border: 3px solid black;
+  display: flex;
+  padding: 10px;
+  background-color: #f1f1f1;
+  flex-direction: row-reverse;
+ }
+ #fxwrap h5{
+  width: 100px;
+  height: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+
+ }
+ #fxwrap{
+  border: 3px solid black;
+  display: flex;
+  background-color: #f1f1f1;
+  padding: 10px;
+    flex-wrap:wrap-reverse;
+    justify-content: space-between;
+ }
+ #fxo h5{
+  width: 100px;
+  height: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+
+ }
+ #fxo{
+  border: 3px solid black;
+  display: flex;
+  padding: 10px;
+  background-color: #f1f1f1;
+    justify-content: space-between;
+ }
+ #fxg h5{
+  width: 100px;
+  height: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  font-size: 30px;
+  margin: 10px;
+  padding: 10px;
+
+ }
+ #fxg{
+  border: 3px solid black;
+  display: flex;
+  padding: 10px;
+  background-color: #f1f1f1;
+    
+ }
+ /*cursor*/
+ 
+ #cursor{
+  display: flex;
+  padding: 10px;
+  border: 3px solid rgb(3, 3, 3);
+  width: 200px;
+  text-align: center;
+  justify-content: center;
+}
+#cursor p{
+  padding: 10PX;
+  align-content: center;
+  text-align: center;
+
+  
+}
+#cursor div p{
+  display: flex;
+  display: inline-block;
+}
+/* grid*/
+#grdd h1{
+  background-color: blue;
+  text-align: center;
+  padding: 20px;
+ 
+}
+#grdd{
+  border: 2px solid black;
+ padding: 10px;
+ display: grid;
+ grid-template-columns: auto auto auto auto auto;
+ gap: 10px;
+    }
+#grdg > h1{ 
+  background-color: blue;
+  text-align: center;
+  padding: 20px;
+   }
+  #grdg{
+ margin-top: 20px;
+  display: grid;
+ grid-template-columns: auto auto auto auto auto;
+ border: 2px solid black;
+ column-gap: 30px;
+  padding: 10px;
+  row-gap: 40px;
+  }
+     #grdl > h1{ 
+      background-color: blue;
+      text-align: center;
+      padding: 20px;
+       }
+       #grdl{
+         display: grid;
+         gap: 10px 10px;
+        grid-template-columns: auto auto auto auto auto;
+        border: 2px solid black;
+         padding: 10px;
+
+         }
+.itemc{
+  grid-column-start: 1;
+  grid-column-end: 3;
+}
+.itemr{
+  grid-row-start: 2;
+  grid-row-end: 4;
+}
+.itemrc{
+  grid-row: 2/6;
+  grid-column: 2/4;
+}
+/* dropdownnnnnnnnnnnnnnnnnn */
+.dropdown button{
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  background-color: #ebdbdb;
+  border: none;
+  width: 190px;
+  border-radius: 5px;
+}
+
+.dropdown-content{
+  display: none;
+  position: absolute;
+  background-color: #945b5b;
+  min-width: 160px;
+ padding: 20px;
+ border-radius: 10px;
+ box-shadow: 0px 10px 26px 0px rgba(0,0,0,0.2);
+  text-decoration: none;
+  opacity: 0.8;
+  box-shadow: 0px 28px 16px 10px rgb(10, 0, 0);
+  padding: 12px 16px;
+  z-index: 1;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  
+}
+#drop {
+  width: 200px;
+  background-color: #3498db;
+  padding: 10px;
+  border-radius: 8px;
+  color: rgb(9, 0, 0);
+}
+
+/* General styling */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#nested > li {
+  padding: 10px;
+  position: relative;
+  background-color: #2980b9;
+  margin-bottom: 2px;
+  cursor: pointer;
+}
+
+#nested > li:hover {
+  background-color: #1f618d;
+}
+
+/* First nested list (innernested) */
+#innernested {
+  display: none;
+  background-color: #5dade2;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 180px;
+  z-index: 1;
+}
+
+/* Show first nested list on hover */
+#nested li:hover > #innernested {
+  display: block;
+}
+
+#innernested li {
+  padding: 10px;
+  position: relative;
+  background-color: #5dade2;
+}
+
+#innernested li:hover {
+  background-color: #3498db;
+}
+
+/* Second nested list (in-inner) */
+#in-inner {
+  display: none;
+  background-color: #aed6f1;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  min-width: 160px;
+  z-index: 2;
+}
+
+/* Show second nested list on hover */
+#innernested li:hover > #in-inner {
+  display: block;
+}
+
+#in-inner li {
+  padding: 10px;
+  background-color: #aed6f1;
+}
+
+#in-inner li:hover {
+  background-color: #85c1e9;
+}
+/* navvbarr*/
+.navv{
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(126, 32, 32, 0.623);
+  color: rgb(255, 255, 255);
+  padding: 30px;
+  list-style: none;
+  border-radius: 20px;
+
+}
+.navv li:hover{
+  background-color: rgba(57, 131, 85, 0.642);
+  transform: scale(2.2);
+  color: black;
+}
+/* mask imageeeeee */
+.masked-image {
+  width: 300px;
+  height: 300px;
+  -webkit-mask-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Facebook_Logo_2023.png/1200px-Facebook_Logo_2023.png');
+  mask-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Facebook_Logo_2023.png/1200px-Facebook_Logo_2023.png');
+
+  -webkit-mask-size: cover;
+
+  mask-size: cover;
+  overflow: hidden;
+}
+
+.masked-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.masked-image2 {
+  width: 300px;
+  height: 300px;
+  -webkit-mask-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1022px-WhatsApp.svg.png');
+  mask-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1022px-WhatsApp.svg.png');
+  -webkit-mask-size: cover;
+  mask-size: cover;
+  overflow: hidden;
+}
+.masked-image2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.masked-image3 {
+  width: 300px;
+  height: 300px;
+  -webkit-mask-image: url('https://images.twinkl.co.uk/tw1n/image/private/t_630/u/ux/regular-triangle_ver_1.png');
+  mask-image: url('https://images.twinkl.co.uk/tw1n/image/private/t_630/u/ux/regular-triangle_ver_1.png');
+  -webkit-mask-size: cover;
+  mask-size: cover;
+  overflow: hidden;
+}
+.masked-image3 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mask div img{
+  justify-content: center;
+  animation-duration: 9s;
+  animation-name: mask;
+  animation-iteration-count: infinite;
+
+}
+.mask{
+  display: flex;
+  justify-content: center;
+}
+
+@keyframes mask{
+  0%{
+   
+  transform: rotate(30deg);
+
+  }
+}
